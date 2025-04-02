@@ -1,8 +1,8 @@
 ## First Steps
-- First create your account.
+- First head here "https://crowdin.com/project/toncodes" and create your account.
 - You can customize your profile and picture on the top right:
 
-![image](https://github.com/user-attachments/assets/407476d1-aaf9-48c8-b029-f351dfe84f92)
+![image](https://github.com/user-attachments/assets/2d087668-5104-4836-a1d5-400da2db1b75)
 
 - Once you're ready, you can head to "https://crowdin.com/project/toncodes" and click join.
 
