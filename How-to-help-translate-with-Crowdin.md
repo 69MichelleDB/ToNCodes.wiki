@@ -4,8 +4,6 @@
 
 ![image](https://github.com/user-attachments/assets/2d087668-5104-4836-a1d5-400da2db1b75)
 
-## HUD
-
 - Once you're ready, you can head to "https://crowdin.com/project/toncodes" and click join.
 
 ![image](https://github.com/user-attachments/assets/12e6baab-b62a-470b-9d9e-1c2533a9f8da)
@@ -13,6 +11,8 @@
 - Then you can select the language you'd like to help with and select `en.json`, this will be our base file.
 
 ![image](https://github.com/user-attachments/assets/6a2a5576-3222-4fb1-bf7d-ca5302d900b9)
+
+## HUD
 
 - This is the main HUD:
 
