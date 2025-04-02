@@ -34,6 +34,6 @@ I feel like it could be too overwhelming, so Crowdin should simplify things by a
 
 - If you have any questions, please open a thread in [discussions](https://github.com/69MichelleDB/ToNCodes/discussions).
 
-- If you want to collab but your language is no in the available ones, please let me know [here](https://github.com/69MichelleDB/ToNCodes/discussions/42) and I will add it. 
+- If you want to collab but your language is not in the list, please let me know [here](https://github.com/69MichelleDB/ToNCodes/discussions/42) and I will add it. 
 
 - And that should be it. Once approved the translations will eventually be added to the main branch and your name will be displayed as a translator collaborator under the Credits section at the front page of the project (README.md)
