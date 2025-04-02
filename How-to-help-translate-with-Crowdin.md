@@ -1,0 +1,21 @@
+## First Steps
+- First create your account.
+- You can customize your profile and picture on the top right:
+
+![image](https://github.com/user-attachments/assets/407476d1-aaf9-48c8-b029-f351dfe84f92)
+
+- Once you're ready, you can head to "https://crowdin.com/project/toncodes" and click join.
+
+![image](https://github.com/user-attachments/assets/12e6baab-b62a-470b-9d9e-1c2533a9f8da)
+
+- Then you can select the language you'd like to help with and select `en.json`, this will be our base file.
+
+![image](https://github.com/user-attachments/assets/6a2a5576-3222-4fb1-bf7d-ca5302d900b9)
+
+- This is the main HUD:
+
+![image](https://github.com/user-attachments/assets/9c1dead2-1656-4e8e-99a1-d062b761f4c5)
+
+- Once you've translated a line, you can click the Save button or ctrl + enter to save progress.
+
+![image](https://github.com/user-attachments/assets/7a322ff2-9f42-49b3-b829-ed5f08f1d379)
