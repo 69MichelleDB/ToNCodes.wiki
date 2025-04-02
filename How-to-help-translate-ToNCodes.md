@@ -1,4 +1,7 @@
-## Sign up
+## Intro
+After some researching I decided to use the same website VRChat uses for community translations, Crowdin. It should be easier and less messy than using GitHub for people not used to all the git workflow, I feel like it could be too overwhelming, so Crowdin should simplify things by a huge margin by focusing just on the translation and leaving all the pulling and pushing to my and their GitHub integration.
+
+## Getting started
 - First head here "https://crowdin.com/project/toncodes" and create your account.
 - You can customize your profile and picture on the top right:
 
@@ -13,7 +16,6 @@
 ![image](https://github.com/user-attachments/assets/6a2a5576-3222-4fb1-bf7d-ca5302d900b9)
 
 ## HUD
-
 - This is the main HUD:
 
 ![image](https://github.com/user-attachments/assets/9c1dead2-1656-4e8e-99a1-d062b761f4c5)
