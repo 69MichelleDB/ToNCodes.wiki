@@ -1,5 +1,7 @@
 ## Intro
-After some researching I decided to use the same website VRChat uses for community translations, Crowdin. It should be easier and less messy than using GitHub for people not used to all the git workflow, I feel like it could be too overwhelming, so Crowdin should simplify things by a huge margin by focusing just on the translation and leaving all the pulling and pushing to my and their GitHub integration.
+After some researching I decided to use the same website VRChat uses for community translations, Crowdin. It should be easier and less messy than using GitHub for people not used to all the git workflow.
+
+I feel like it could be too overwhelming, so Crowdin should simplify things by a huge margin by focusing just on the translation part and leaving all the pulling and pushing to me and their GitHub integration.
 
 ## Getting started
 - First head here "https://crowdin.com/project/toncodes" and create your account.
