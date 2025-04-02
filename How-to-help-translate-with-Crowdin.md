@@ -19,3 +19,5 @@
 - Once you've translated a line, you can click the Save button or ctrl + enter to save progress.
 
 ![image](https://github.com/user-attachments/assets/7a322ff2-9f42-49b3-b829-ed5f08f1d379)
+
+- And that should be it. Once approved the translations will eventually be added to the main branch and your name will be displayed as a translator collaborator under the Credits section at the front page of the project (README.md)
