@@ -1,8 +1,10 @@
-## First Steps
+## Sign up
 - First head here "https://crowdin.com/project/toncodes" and create your account.
 - You can customize your profile and picture on the top right:
 
 ![image](https://github.com/user-attachments/assets/2d087668-5104-4836-a1d5-400da2db1b75)
+
+## HUD
 
 - Once you're ready, you can head to "https://crowdin.com/project/toncodes" and click join.
 
@@ -19,5 +21,11 @@
 - Once you've translated a line, you can click the Save button or ctrl + enter to save progress.
 
 ![image](https://github.com/user-attachments/assets/7a322ff2-9f42-49b3-b829-ed5f08f1d379)
+
+## Notes
+
+- If you see text between brackets like {file}, these are variables and need to be included in the final translation without changing the name inside the brackets, for example: "The file {file} is available" would translate to "El fichero {file} está disponible".
+
+- If Crowdin complains about names like "log", "websocket" and such, you can ignore it.
 
 - And that should be it. Once approved the translations will eventually be added to the main branch and your name will be displayed as a translator collaborator under the Credits section at the front page of the project (README.md)
