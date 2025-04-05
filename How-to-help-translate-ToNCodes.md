@@ -3,6 +3,10 @@ After some researching I decided to use the same website VRChat uses for communi
 
 I feel like it could be too overwhelming, so Crowdin should simplify things by a huge margin by focusing just on the translation part and leaving all the pulling and pushing to me and their GitHub integration.
 
+## New language
+
+If the language you want to help with, is not on the project, [please let me know and I will add it](https://github.com/69MichelleDB/ToNCodes/discussions/42).
+
 ## Getting started
 - First head here "https://crowdin.com/project/toncodes" and create your account.
 - You can customize your profile and picture on the top right:
